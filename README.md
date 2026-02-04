@@ -1,4 +1,4 @@
-# CS-320 Projects
+# White-Box-Logic-Validation
 
 ## Overview
 This repository contains my project work for **CS 320: Software Testing, Automation, and Quality Assurance** at Southern New Hampshire University. It includes selected artifacts from both Project One and Project Two that demonstrate my ability to design, test, and maintain high-quality software systems through the use of automated testing and quality assurance strategies.
